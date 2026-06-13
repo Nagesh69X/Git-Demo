@@ -16,4 +16,9 @@ System.out.println("Nagesh Chauhan");
 	      System.out.println("Learning Git");
 	}
 
+	public void deleteTwitter()
+	{
+		System.out.println("Delete Twitter account");
+	}
+
 }

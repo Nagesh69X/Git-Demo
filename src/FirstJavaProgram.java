@@ -7,5 +7,10 @@ public class FirstJavaProgram {
       System.out.println("Nagesh");
       System.out.println("Automation");
 	}
+	
+	public void addTwitter()
+	{
+		System.out.println("Add Twitter account");
+	}
 
 }
